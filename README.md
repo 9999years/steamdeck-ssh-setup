@@ -31,9 +31,9 @@ the least!
 7. Open a file browser and navigate to the USB drive.
 8. Double click `steamdeck-ssh-setup.sh` to launch it.
 9. Sorry, you need to type for this part:
-   a. Enter a new password for your Linux account on your Steam Deck.
-   b. Enter the password again to confirm it.
-   c. Enter the password again for the `sudo` prompt.
+   1. Enter a new password for your Linux account on your Steam Deck.
+   2. Enter the password again to confirm it.
+   3. Enter the password again for the `sudo` prompt.
 10. Enjoy!
 
 ## What does it do?
