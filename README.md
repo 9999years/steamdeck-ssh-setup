@@ -6,6 +6,10 @@ Unless you have a USB-C dock with a keyboard and mouse handy to plug your Steam
 Deck into, typing the shell commands needed to enable `sshd` is annoying to say
 the least!
 
+This script automates `sshd` setup for Steam Decks. You _will_ need to type a
+password three times (twice to set the password and once for `sudo`), but
+that's it; no typing commands into the shell manually.
+
 ## Usage
 
 1. Connect a USB drive to your computer.
